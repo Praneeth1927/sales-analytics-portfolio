@@ -1,0 +1,13 @@
+product_id,product_name,product_family,list_price
+PRD01,Cardiac Monitor,Cardiology,18000
+PRD02,Stent System,Cardiology,4500
+PRD03,Ablation Catheter,Cardiology,7200
+PRD04,Pacemaker,Rhythm Management,12500
+PRD05,Defibrillator,Rhythm Management,28000
+PRD06,Endoscope,Endoscopy,22000
+PRD07,Biopsy Forceps,Endoscopy,650
+PRD08,Urology Laser,Urology,65000
+PRD09,Neuro Stimulator,Neuromodulation,31000
+PRD10,Guide Wire Kit,Peripheral,300
+PRD11,Imaging Software,Software,15000
+PRD12,Service Contract,Services,9000
